@@ -1,1 +1,0 @@
-# Smart_Heart_Prediction_And_Patient_Management_System_DBMS_F26
